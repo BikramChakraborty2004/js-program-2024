@@ -22,7 +22,7 @@ console.log(typeof(name))
 console.log(typeof(age))
 console.log(typeof(isLoggedIn))
 
-console.log(typeof(null))
-console.log(typeof(undefined))
+console.log(typeof(null))//null is object type 
+console.log(typeof(undefined)) it returns undefined string 
 
 
